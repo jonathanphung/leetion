@@ -47,7 +47,7 @@ Save your LeetCode solutions directly to Notion with one click.
    - Chrome: `chrome://extensions`
    - Firefox: `about:debugging#/runtime/this-firefox`
 3. Enable "Developer mode" (Chrome) or click "Load Temporary Add-on" (Firefox)
-4. Load the extension folder
+4. Select the folder containing `manifest.json` in Chrome, or select `manifest.json` directly in Firefox.
 
 ## Setup
 
